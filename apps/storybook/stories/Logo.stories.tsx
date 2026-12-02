@@ -2,25 +2,21 @@ import type { Meta, StoryObj } from "@storybook/react-vite";
 import guidelines from "@staywirekit/tokens/guidelines.json";
 import { Page, Hero, Section, Grid, LogoTile, DownloadLink, brandUrl, repoUrl } from "./guide";
 
-// The wordmark is typographic: lowercase "staywire" in Fraunces with the wire
-// mark — a line carrying one stay (a roofline node) that terminates in an
-// indigo dot. Original to staywire; the SVGs in brand/.../logo mirror this.
+// The mark is "Splice": two solid elbows meeting across an open diagonal
+// (Troy's pick, Dec 1 2026, from the GPT-6 Astra logo study). One colour. The
+// wordmark is lowercase "staywire" in Fraunces beside it. Original to
+// staywire; the SVGs in brand/.../logo mirror this.
 // The inline render below is the canonical presentation (real Fraunces);
 // LogoTile falls back to a rendered note if an SVG is missing.
 
 function InlineWordmark({ onDark = false }: { onDark?: boolean }) {
   return (
     <span className="inline-flex items-baseline gap-3">
-      <svg viewBox="0 0 48 48" width={30} height={30} aria-hidden className="self-center">
+      <svg viewBox="0 0 64 64" width={34} height={34} aria-hidden className="self-center">
         <path
-          d="M4 31 H15 L24 15 L33 31 H39"
-          stroke={onDark ? "var(--color-paper-on-night)" : "var(--color-ink)"}
-          strokeWidth={3}
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          fill="none"
+          d="M8 36V23Q8 8 23 8H48L36 20H24Q20 20 20 24V36L8 48Z M56 28V41Q56 56 41 56H16L28 44H40Q44 44 44 40V28L56 16Z"
+          fill={onDark ? "var(--color-paper-on-night)" : "var(--color-ink)"}
         />
-        <circle cx={44} cy={31} r={3.5} fill="var(--color-indigo)" />
       </svg>
       <span
         className="font-display font-normal"
@@ -62,7 +58,7 @@ export const Logo: StoryObj = {
     <Page>
       <Hero
         title="Logo"
-        lead="The mark is a wire carrying one stay — a roofline node on the signal path, terminated by the indigo dot. The wordmark is lowercase Fraunces beside it. Nothing else is sanctioned."
+        lead="The mark is Splice: two solid elbows meeting across an open diagonal. One colour, ink on light and paper on night; on an app tile it sits in paper on ink or wire indigo. The wordmark is lowercase Fraunces beside it. Nothing else is sanctioned."
       />
       <DownloadLink href={repoUrl(guidelines.logo.download)}>Browse the logo kit</DownloadLink>
 
@@ -86,7 +82,7 @@ export const Logo: StoryObj = {
       <Section
         label="Rules"
         title="Use it plainly"
-        intro="Clear space: the height of the roofline node on all sides. The dot is always indigo — never recolour it, never outline the mark, never set the wordmark in a sentence. On photography (rare), prefer the mark alone."
+        intro="Clear space: one elbow's thickness on all sides. Never split the mark into two colours, never outline it, never set the wordmark in a sentence. On photography (rare), prefer the mark alone."
       >
         <></>
       </Section>

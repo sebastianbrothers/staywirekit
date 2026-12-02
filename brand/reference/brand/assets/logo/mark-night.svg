@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" role="img" aria-label="staywire mark">
-  <!-- The wire: a line carrying one stay — a roofline node on the signal path. -->
-  <path d="M4 31 H15 L24 15 L33 31 H39" stroke="#F5F7FB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="44" cy="31" r="3.5" fill="#4D5BF5"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Staywire mark"><g fill="#FAFBFD"><path d="M8 36V23Q8 8 23 8H48L36 20H24Q20 20 20 24V36L8 48Z M56 28V41Q56 56 41 56H16L28 44H40Q44 44 44 40V28L56 16Z"/></g></svg>
